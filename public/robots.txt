@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://visualxp-drive.vercel.app/sitemap.xml

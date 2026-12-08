@@ -1,0 +1,10 @@
+# Como copiar este app para um repositório novo
+
+1. Copie a pasta `drive-economy` inteira (é a raiz do app).
+2. `git init` + `npm install` + `.env.local` com `GOOGLE_CLIENT_ID`.
+3. No Google Cloud, libere `http://localhost:3000` e o domínio da Vercel.
+4. `npm run dev` e clique em “Ver quanto posso economizar”.
+
+No NovaDrive este app abre em `/driveEconomy` (mesmo Next.js, sem segundo servidor).
+No repo separado, deixe `NEXT_PUBLIC_DRIVE_ECONOMY_BASE` vazio para as rotas ficarem na raiz (`/`, `/dashboard`).
+

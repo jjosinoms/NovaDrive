@@ -1,0 +1,25 @@
+{
+  "name": "NovaDrive",
+  "short_name": "NovaDrive",
+  "description": "Explorador do Google Drive com interface moderna.",
+  "start_url": "/explorer",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07111f",
+  "theme_color": "#4f8cff",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
